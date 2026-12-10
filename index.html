@@ -790,14 +790,24 @@
   <div class="reveal">
     <div class="section-tag">Contact</div>
     <h2>Get in touch</h2>
+    <p class="section-intro">Just drop us an email and we'll usually get back to you within 2 business days.</p>
   </div>
-  <div id="tally-wrap">
-  <p class="form-privacy-note">
-    Our <a href="legal.html#privacy">Privacy Policy</a> applies.
-  </p>
-  <button class="btn btn-outline" type="button" onclick="loadTally()">Load contact form</button>
-  <p class="form-privacy-note">Or email us at <a href="mailto:info@insilicophysics.com">info@insilicophysics.com</a></p>
-</div>
+  <div style="margin-top: 2rem;">
+    <a href="mailto:info@insilicophysics.com" class="btn btn-accent">info@insilicophysics.com</a>
+  </div>
+
+  <div style="margin-top: 3.5rem; padding-top: 2.5rem; border-top: 1px solid var(--border-light); max-width: 700px;">
+    <h3>Prefer a contact form?</h3>
+    <p style="color: var(--fg-body); font-size: 0.95rem; margin: 0.5rem 0 1.25rem;">
+      We reply to form inquiries by email. Some company mail filters hold back messages from senders they haven't seen before, so our reply may not reach you.
+      If you haven't heard from us within 2 business days, please write to
+      <a href="mailto:info@insilicophysics.com" style="color: var(--accent); text-decoration: none;">info@insilicophysics.com</a> directly.
+    </p>
+    <div id="tally-wrap">
+      <button class="btn btn-outline" type="button" onclick="loadTally()">Load contact form</button>
+      <p class="form-privacy-note">The form is provided by Tally. Loading it connects your browser to Tally's servers.</p>
+    </div>
+  </div>
 <script>
   function loadTally() {
     document.getElementById('tally-wrap').innerHTML =
@@ -805,7 +815,7 @@
       ' width="100%" height="500" frameborder="0" title="Contact Form"></iframe>';
   }
 </script>
-  <p class="form-privacy-note">
+  <p class="form-privacy-note" style="margin-top: 2rem;">
   Your data will be processed only to handle your inquiry.
   For details, see our <a href="legal.html#privacy">Privacy Policy</a>.
 </p>
