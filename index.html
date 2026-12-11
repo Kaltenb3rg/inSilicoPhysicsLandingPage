@@ -930,13 +930,6 @@
         if (!vis.includes(links[current])) select(links.indexOf(vis[0]), started);
         else { $('.mp-idx').textContent = vis.indexOf(links[current]) + 1; $('.mp-total').textContent = vis.length; }
       }));
-
-      // start the first video muted once the section scrolls into view
-      if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-        new IntersectionObserver((es, o) => {
-          if (es[0].isIntersecting) { if (!started) embed(stage.dataset.id); o.disconnect(); }
-        }, { threshold: 0.4 }).observe(stage);
-      }
     })();
 
   </script>
